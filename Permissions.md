@@ -1,12 +1,16 @@
 # Groups
 
 ### essentialserver.*
+Gives permission to **all** commands within EssentialServer.
 |Permission|Enabled|
 |-|-|
 |`essntialserver.es`|true|
-|`essntialserver.es`|true|
-|`essntialserver.es`|true|
-|`essntialserver.es`|true|
+|`essentialserver.gamemode`|true|
+|`essentialserver.gamemode.others`|true|
+|`essentialserver.help`|true|
+|`e`|true|
+|`e`|true|
+|`e`|true|
 * essentialserver.es: true
 * essentialserver.gamemode: true
 * essentialserver.gamemode.others: true

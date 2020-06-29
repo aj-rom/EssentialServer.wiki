@@ -11,6 +11,7 @@ Gives permission to **all** commands within EssentialServer.
 |`e`|true|
 |`e`|true|
 |`e`|true|
+|`e`|true|
 * essentialserver.es: true
 * essentialserver.gamemode: true
 * essentialserver.gamemode.others: true

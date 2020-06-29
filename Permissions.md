@@ -10,9 +10,9 @@
 ```
 |Command|Permission|Description|
 |-|-|-|
-|`es`|`essntialserver.info`|Shows basic plugin information|
-|`es reload`|`essntialserver.reload`|Reloads the warps and configuration.|
-|`eshelp`|` essentialserver.help`|Shows the basic help for commands in this plugin.|
+|`/es`|`essntialserver.info`|Shows basic plugin information|
+|`/es reload`|`essntialserver.reload`|Reloads the warps and configuration.|
+|`/eshelp`|` essentialserver.help`|Shows the basic help for commands in this plugin.|
 |`/clear [player]`|`essentialserver.clear`|Clears your inventory or the player specified.|
 |`/feed [player]`|`essentialserver.feed`|Fill your tummy with some invisible food.|
 |`/heal [player]`|`essentialserver.heal`|Heal yourself or the player specified.|

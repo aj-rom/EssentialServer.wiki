@@ -1,3 +1,6 @@
+## Table of Contents
+1.  [All Permissions](#Full-List)
+2.  [Permission Groups](#Groups)
 ## Full List
 ### Arguments with [] are optional although require higher permission.
 **For example:**

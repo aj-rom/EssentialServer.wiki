@@ -18,22 +18,19 @@ Gives permission to **all** commands within EssentialServer.
 |`essentialserver.feed.others`|true|
 |`essentialserver.god`|true|
 |`essentialserver.god.others`|true|
-|`essentialserver.`|true|
-|`essentialserver.`|true|
-* essentialserver.clear: true
-* essentialserver.clear.others: true
-* essentialserver.fly: true
-* essentialserver.fly.others: true
-* essentialserver.burn: true
-* essentialserver.burn.others: true
-* essentialserver.spawn: true
-* essentialserver.spawn.others: true
-* essentialserver.vanish: true
-* essentialserver.vanish.others: true
-* essentialserver.tp: true
-* essentialserver.tp.others: true
-* essentialserver.tp.bypass: true
-* essentialserver.invsee: true
-* essentialserver.warp: true
-* essentialserver.setwarp: true
-* essentialserver.delwarp: true
+|`essentialserver.clear`|true|
+|`essentialserver.clear.others`|true|
+|`essentialserver.fly`|true|
+|`essentialserver.fly.others`|true|
+|`essentialserver.burn`|true|
+|`essentialserver.burn.others`|true|
+|`essentialserver.spawn`|true|
+|`essentialserver.spawn.others`|true|
+|`essentialserver.vanish`|true|
+|`essentialserver.vanish.others`|true|
+|`essentialserver.tp`|true|
+|`essentialserver.tp.others`|true|
+|`essentialserver.tp.bypass`|true|
+|`essentialserver.warp`|true|
+|`essentialserver.setwarp`|true|
+|`essentialserver.delwarp`|true|

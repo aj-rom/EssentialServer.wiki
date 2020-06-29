@@ -1,4 +1,12 @@
-# Groups
+## Full List
+|Command|Permission|Description|
+|-|-|-|
+|``|``||
+|``|``||
+|``|``||
+|``|``||
+
+## Groups
 
 ### essentialserver.*
 Gives permission to **all** commands within EssentialServer.

@@ -8,24 +8,18 @@ Gives permission to **all** commands within EssentialServer.
 |`essentialserver.gamemode`|true|
 |`essentialserver.gamemode.others`|true|
 |`essentialserver.help`|true|
-|`e`|true|
-|`e`|true|
-|`e`|true|
-|`e`|true|
-* essentialserver.es: true
-* essentialserver.gamemode: true
-* essentialserver.gamemode.others: true
-* essentialserver.help: true
-* essentialserver.smite: true
-* essentialserver.smite.others: true
-* essentialserver.kill: true
-* essentialserver.kill.others: true
-* essentialserver.heal: true
-* essentialserver.heal.others: true
-* essentialserver.feed: true
-* essentialserver.feed.others: true
-* essentialserver.god: true
-* essentialserver.god.others: true
+|`essentialserver.smite`|true|
+|`essentialserver.smite.others`|true|
+|`essentialserver.kill`|true|
+|`essentialserver.kill.others`|true|
+|`essentialserver.heal`|true|
+|`essentialserver.heal.others`|true|
+|`essentialserver.feed`|true|
+|`essentialserver.feed.others`|true|
+|`essentialserver.god`|true|
+|`essentialserver.god.others`|true|
+|`essentialserver.`|true|
+|`essentialserver.`|true|
 * essentialserver.clear: true
 * essentialserver.clear.others: true
 * essentialserver.fly: true

@@ -78,6 +78,6 @@ Gives permission to **all** commands within EssentialServer.
 |`essentialserver.warp`|true|
 |`essentialserver.setwarp`|true|
 |`essentialserver.delwarp`|true|
-|`essentialserver.warp.*`|true|
+|`essentialserver.warps.*`|true|
 |`essentialserver.tp.bypass-cooldown`|true|
 |`essentialserver.warp.bypass-cooldown`|true|

@@ -8,6 +8,12 @@
 /clear - Requires essentialserver.clear
 /clear [player] - Requires essentialserver.clear.others
 ```
+If a player has <somePerm>.others, they will also have <somePerm>
+**For example:**
+```
+A player with essentialserver.clear.others can run /clear and /clear <player>
+Although a player with essentialserver.clear can run /clear, but not /clear <player>
+```
 |Command|Permission|Description|
 |-|-|-|
 |`/es`|`essntialserver.info`|Shows basic plugin information|
@@ -28,9 +34,9 @@
 |`/setspawn`|`essentialserver.setspawn`|Set the spawn for the server.|
 |`/gamemode <mode> [player]`|`essentialserver.gamemode`|Changes your gamemode or the player.|
 |`/invsee [player]`|`essentialserver.invsee`|Allows you to look inside of players inventory.|
-|`/warp`|`essentialserver.warp`|Teleport to the specified warp.|
-|`/warp <WarpName>`|`essentialserver.warp.<WarpName>`|Teleport to a specific warp.|
-||`essentialserver.warp.*`|Allows you to teleport to all the warps.|
+|`/warp`|`essentialserver.warp`|Teleport to the specified warp or view your accessible warps.|
+|`/warp <WarpName>`|`essentialserver.warps.<WarpName>`|Teleport to a specific warp.|
+||`essentialserver.warps.*`|Allows you to teleport to all the warps.|
 ||`essentialserver.warp.bypass-cooldown`|Allows you to bypass the warp cooldown.|
 |`/setwarp <WarpName>`|`essentialserver.setwarp`|Add your current location as a warp.|
 |`/delwarp <WarpName>`|`essentialserver.delwarp`|Delete a warp|

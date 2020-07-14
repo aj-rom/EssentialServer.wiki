@@ -8,7 +8,7 @@
 /clear - Requires essentialserver.clear
 /clear [player] - Requires essentialserver.clear.others
 ```
-If a player has <somePerm>.others, they will also have <somePerm>
+If a player has 'somePerm.others', they will also have 'somePerm'
 **For example:**
 ```
 A player with essentialserver.clear.others can run /clear and /clear <player>
